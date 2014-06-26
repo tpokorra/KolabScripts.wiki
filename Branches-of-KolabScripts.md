@@ -1,8 +1,10 @@
 Organisation of Branches
 ------------------------
 
-Scripts for older Kolab releases will be moved to a branch.
+Scripts for Kolab releases will be moved to a branch.
 
 You can find all branches at https://github.com/TBits/KolabScripts/branches/all
 
-The master currently contains the scripts and patches for Kolab 3.2. Once a newer release comes out, we will create a branch for 3.2, and develop on master for the current new release.
+The master currently contains the scripts and patches for the current version from Kolab git.
+
+Once a release comes out, we create a branch for it, and maintain the branch during the time that we use it in production.
