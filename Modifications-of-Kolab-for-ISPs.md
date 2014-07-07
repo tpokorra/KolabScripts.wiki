@@ -25,6 +25,6 @@ This helps with setting up test and development servers in a quick and reproduca
 * Enable mail forwarding only users
 * Catchall Email addresses
 * Domain administrators
-** mail quota across domains
-** default quota for users per domain
+ * mail quota across domains
+ * default quota for users per domain
 * Allow alias addresses from other domain
