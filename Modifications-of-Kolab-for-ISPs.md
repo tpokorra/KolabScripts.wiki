@@ -17,7 +17,7 @@ The modifications part of the TBits scripts can be grouped into "Backported bugf
 These are patches that have been fixed in git master already, but are not part of the official packages in the Updates repository yet.
 
 ## Automated installation and configuration
-This helps with setting up test and development servers in a quick and reproducable way.
+These scripts help with setting up test and development servers in a quick and reproducable way, and also enable functionality that is already part of Kolab but not enabled by default.
 * setup-kolab without user interaction
 * configure access to the server over https/SSL
 * Enable mail forwarding only users
