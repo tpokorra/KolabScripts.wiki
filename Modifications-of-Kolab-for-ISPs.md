@@ -1,7 +1,7 @@
 ##Reason
 Kolab is a great software. It is intended for various use cases.
 
-The community version of Kolab has some basic support for multi domain operation, which has to be configured by the administrator.
+The community version of Kolab has basic support for multi domain operation, which has to be configured by the administrator.
 
 This makes sense, because every usage scenario looks different.
 
