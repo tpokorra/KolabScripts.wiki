@@ -1,5 +1,5 @@
 ## Words of Caution
-Please only use this on a clean machine, because the script will destroy all stored emails and databases on the machine!
+Please only use this on a clean machine, because the scripts will destroy all stored emails and databases on the machine!
 
 We work with CentOS. The scripts might work on Debian too, but we don't test it that much. Github pull requests are welcome...
 
