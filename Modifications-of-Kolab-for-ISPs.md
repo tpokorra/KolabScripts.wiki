@@ -19,6 +19,7 @@ These are patches that have been fixed in git master already, but are not part o
 ## Automated installation and configuration
 This helps with setting up test and development servers in a quick and reproducable way.
 * setup-kolab without user interaction
+* configure SSL, https
 
 ## New Features for ISPs
 * Enable mail forwarding only users
