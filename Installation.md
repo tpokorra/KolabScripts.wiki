@@ -38,6 +38,6 @@ Attention: please read through the scripts and find out if they do what you want
 
 Also have a look at [initTBitsCustomizationsDE.sh](https://github.com/TBits/KolabScripts/blob/Kolab3.2/kolab/initTBitsCustomizationsDE.sh), perhaps there are some useful customizations for you as well.
 
-For more information about the scripts, have a look at [Modifications of Kolab for ISP Setup].
+For more information about the scripts, have a look at [Modifications of Kolab for ISP Setup](ModificationsTBits).
 
 
