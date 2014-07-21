@@ -1,0 +1,20 @@
+The kolab sync process creates new mailboxes and new domains, when they are created in the Kolab Webadmin.
+It periodically checks the LDAP directory for changes, and then adds the domains and mailboxes to Cyrus IMAP.
+
+Sometimes, the sync fails, and it is good to see why the process hangs.
+
+To test this, run these commands:
+```
+service kolabd stop
+kolab -d 9 sync 2>&1 | tee kolab-sync.log
+service kolabd start
+```
+
+This is the code for the kolabd service:
+* https://git.kolab.org/pykolab/tree/kolabd/__init__.py#n213
+
+The code for the commandline sync starts here:
+* https://git.kolab.org/pykolab/tree/pykolab/cli/cmd_sync.py
+
+Synchronization happens here:
+* https://git.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py#n972
