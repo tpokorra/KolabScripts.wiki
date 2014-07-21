@@ -21,3 +21,7 @@ Synchronization happens here:
 
 The log is written to:
 * /var/log/kolab/pykolab.log
+
+Timing: 
+* if you add or delete a domain, in the default setup, it can take up to 10 minutes for the change to take effect (https://git.kolab.org/pykolab/tree/kolabd/__init__.py#n272)
+* if you restart the kolabd service, it takes in the default setup 10 seconds per existing domain, for kolabd to become ready for adding new mailboxes etc (https://git.kolab.org/pykolab/tree/kolabd/__init__.py#n287)
