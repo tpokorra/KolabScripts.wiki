@@ -18,3 +18,6 @@ The code for the commandline sync starts here:
 
 Synchronization happens here:
 * https://git.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py#n972
+
+The log is written to:
+* /var/log/kolab/pykolab.log
