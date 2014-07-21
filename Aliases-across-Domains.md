@@ -12,3 +12,8 @@ TODO: manual modifications to virtual map files, etc: https://github.com/TBits/K
 # You can also enable aliases for domains here to receive emails properly, eg. @test2.de @test.de;
 # You need to run postmap on the file after manually changing it!
 ```
+
+TODO several cases:
+* alias domain: all emails to an alias domain go the same email at the domain (eg. firstname@my-support.com should go to the  same email firstname@mysupport.com)
+* catchall: all emails to a domain that don't match an email address should go to a specific email account
+* catchall across domains: all emails to a domain that don't match an email address should go to a specific email account on another domain
