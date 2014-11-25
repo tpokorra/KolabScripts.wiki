@@ -17,4 +17,6 @@ Error: emails stuck in queue
 
     timed out while receiving the initial server greeting
 
-This happens when sending emails should connect to amavis
+This happens when sending emails should connect to amavis. 
+
+After a reboot of the whole machine, the emails were sent.
