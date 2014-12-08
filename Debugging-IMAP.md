@@ -1,3 +1,5 @@
+See also: http://docs.kolab.org/administrator-guide/using-the-kolab-command-line.html
+
 To list all mailboxes:
 
     kolab list-mailboxes
