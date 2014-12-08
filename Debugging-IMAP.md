@@ -2,6 +2,14 @@ To list all mailboxes:
 
     kolab list-mailboxes
 
+To list acls of a folder:
+
+    kolab list-mailbox-acls "user/test2.test2/Calendar/Personal Calendar@test.pokorra.de"
+          Folder user/test2.test2/Calendar/Personal Calendar@test.pokorra.de
+            lrswited      test.test@test.pokorra.de
+            lrswipkxtecdan test2.test2@test.pokorra.de
+
+
 To show all permissions of shared folders:
 
     /usr/lib/cyrus-imapd/ctl_mboxlist -d
