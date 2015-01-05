@@ -9,3 +9,5 @@ The submit call starts here, for example for user_save: https://git.kolab.org/ko
 The request is posted via http here: https://git.kolab.org/kolab-wap/tree/public_html/js/kolab_admin.js#n2812
 
 The AJAX call is here: https://git.kolab.org/kolab-wap/tree/public_html/js/kolab_admin.js#n405 to /api/user.edit
+
+The user data is then processed here: http://git.kolab.org/kolab-wap/tree/lib/api/kolab_api_service_user.php#n130
