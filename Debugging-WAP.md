@@ -2,3 +2,5 @@ To enable TRACE debugging via `/usr/share/kolab-webadmin/lib/Log.php`, edit `/et
 
     [kolab_wap]
     debug_mode = TRACE
+
+You find the logs in `/var/log/kolab-webadmin/console`
