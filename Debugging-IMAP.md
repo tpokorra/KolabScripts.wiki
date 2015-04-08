@@ -25,6 +25,6 @@ ACL permissions for shared folders: see `man cyradm`, or http://www.cyrusimap.or
 
 see https://wiki.kolab.org/Enable_Imap_protocol_logging for email account myuser@mydomain.de. This will write a separate log file for each IMAP connection:
 
-   mkdir /var/lib/imap/log/myuser@mydomain.de
-   chown cyrus:mail /var/lib/imap/log/myuser@mydomain.de
-   service cyrus-imapd restart
+    mkdir /var/lib/imap/log/myuser@mydomain.de
+    chown cyrus:mail /var/lib/imap/log/myuser@mydomain.de
+    service cyrus-imapd restart
