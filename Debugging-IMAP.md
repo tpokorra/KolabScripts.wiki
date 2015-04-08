@@ -22,3 +22,9 @@ To debug with gdb:
         run -d
 
 ACL permissions for shared folders: see `man cyradm`, or http://www.cyrusimap.org/docs/cyrus-imapd/2.4.9/man/cyradm.1.php
+
+see https://wiki.kolab.org/Enable_Imap_protocol_logging for email account myuser@mydomain.de. This will write a separate log file for each IMAP connection:
+
+   mkdir /var/lib/imap/log/myuser@mydomain.de
+   chown cyrus:mail /var/lib/imap/log/myuser@mydomain.de
+   service cyrus-imapd restart
