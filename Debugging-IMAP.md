@@ -28,3 +28,15 @@ see https://wiki.kolab.org/Enable_Imap_protocol_logging for email account myuser
     mkdir /var/lib/imap/log/myuser@mydomain.de
     chown cyrus:mail /var/lib/imap/log/myuser@mydomain.de
     service cyrus-imapd restart
+
+To see more details of a mailbox, eg. the Minor Version:
+
+    /usr/lib/cyrus-imapd/mbexamine user/myuser/Papierkorb@mydomain.de | more
+
+To fix the mailbox minor version up to 13 for Cyrus IMAP 2.5, and the GUID problems:
+
+    /usr/lib/cyrus-imapd/reconstruct -V 13 -G -r user/myuser@mydomain.de
+
+For more details about the reconstruct parameters, see:
+
+    man reconstruct
