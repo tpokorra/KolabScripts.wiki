@@ -4,4 +4,6 @@ To see the data that is stored in LDAP, these commands are useful:
 ldapsearch -D "cn=Directory Manager" -w $pwd -b uid=test,ou=People,dc=pokorra,dc=de 
 ldapsearch -D "cn=Directory Manager" -w $pwd -b dc=domain20140722144921,dc=de
 ldapsearch -D "cn=Directory Manager" -w $pwd -b cn="Directory Administrators,dc=domain20140722144921,dc=de"
+ldapsearch -x -D "uid=myuser,ou=People,dc=mydomain,dc=de" -w $pwd -b "dc=mydomain,dc=de" \* nsRole aci
+
 ```
