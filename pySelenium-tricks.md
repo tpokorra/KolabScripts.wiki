@@ -8,3 +8,6 @@ btnSave = wait.until(EC.element_to_be_clickable((By.XPATH, "//form[@id=\"passwor
               "timeout: cannot change password");
 btnSave.click()
 ```
+
+## show the HTML code of an element
+    print(elem.get_attribute('innerHTML'));
