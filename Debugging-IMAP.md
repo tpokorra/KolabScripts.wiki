@@ -35,7 +35,11 @@ To see more details of a mailbox, eg. the Minor Version:
 
 To fix the mailbox minor version up to 13 for Cyrus IMAP 2.5, and the GUID problems:
 
-    /usr/lib/cyrus-imapd/reconstruct -V 13 -G -r user/myuser@mydomain.de
+    # better do this in several steps. test first on a test system.
+    # sometimes the emails are marked as unread after this...
+    /usr/lib/cyrus-imapd/reconstruct -V 13 -r -f user/myuser@mydomain.de
+    /usr/lib/cyrus-imapd/reconstruct -G -r -f user/myuser@mydomain.de
+    /usr/lib/cyrus-imapd/reconstruct -R -r -f user/myuser@mydomain.de
 
 For more details about the reconstruct parameters, see:
 
