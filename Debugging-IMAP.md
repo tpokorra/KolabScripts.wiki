@@ -48,3 +48,5 @@ For more details about the reconstruct parameters, see:
 cyradm (see password in /etc/kolab/kolab.conf, section cyrus-imap):
 
     cyradm --user cyrus-admin localhost
+
+Note: port 9993 for Cyrus, 993 for guam!
