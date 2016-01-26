@@ -44,3 +44,7 @@ To fix the mailbox minor version up to 13 for Cyrus IMAP 2.5, and the GUID probl
 For more details about the reconstruct parameters, see:
 
     man reconstruct
+
+cyradm (see password in /etc/kolab/kolab.conf, section cyrus-imap):
+
+    cyradm --user cyrus-admin localhost
