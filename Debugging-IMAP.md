@@ -4,6 +4,11 @@ To list all mailboxes:
 
     kolab list-mailboxes
 
+
+Show the quota and used space for each mailbox:
+
+    kolab list-quota | grep -E "\(Used|Folder\: [^/]*/[^/]*@"
+
 To list acls of a folder:
 
     kolab list-mailbox-acls "user/test2.test2/Calendar/Personal Calendar@test.pokorra.de"
