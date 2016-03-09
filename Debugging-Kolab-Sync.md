@@ -19,7 +19,7 @@ The code for the commandline sync starts here:
 Synchronization happens here:
 * https://git.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py#n972
 
-mailbox folders are created here:
+mailbox folders are created here (user_mailbox_create):
 * https://cgit.kolab.org/pykolab/tree/pykolab/imap/__init__.py
 
 The log is written to:
