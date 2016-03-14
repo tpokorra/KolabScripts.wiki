@@ -18,6 +18,6 @@ testsaslauthd -u test.test@pokorra.de -p secret
 0: OK "Success."
 ```
 
-When developing in pykolab Auth, test the code:
+When developing in pykolab Auth, test the code to see syntax errors:
 
     /usr/sbin/kolab-saslauthd  -l warning --socket /run/saslauthd/mux
