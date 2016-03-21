@@ -18,6 +18,12 @@ testsaslauthd -u test.test@pokorra.de -p secret
 0: OK "Success."
 ```
 
+To test authentication via ldap:
+
+```
+ldapsearch -D "uid=test,ou=People,dc=kolab,dc=pokorra,dc=de" -w $pwd -b ou=People,dc=kolab,dc=pokorra,dc=de 
+```
+
 When developing in pykolab Auth, test the code to see syntax errors:
 
     /usr/sbin/kolab-saslauthd  -l warning --socket /run/saslauthd/mux
