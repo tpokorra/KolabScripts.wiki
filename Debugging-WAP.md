@@ -8,3 +8,8 @@ You find the logs in `/var/log/kolab-webadmin/console` (TRACE, DEBUG, and INFO m
 To add your own debug messages, call anywhere in the WAP code:
 
     Log::error("my test log appears in /var/log/kolab-webadmin/errors");
+
+
+Debugging in `/usr/share/php/Net/LDAP3.php`: 
+
+    $this->_error("my test log appears in /var/log/kolab-webadmin/errors");
