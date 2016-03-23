@@ -17,3 +17,5 @@ To see the current schema:
 ```
 ldapsearch -xLLL -D "cn=Directory Manager" -w $pwd -b "cn=schema" '(objectclass=*)' objectclasses attributetypes
 ```
+
+see also http://directory.fedoraproject.org/docs/389ds/design/dynamically-reload-schema.html
