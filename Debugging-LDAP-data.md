@@ -11,3 +11,9 @@ ldapsearch -D "cn=Directory Manager" -w $pwd -b cn="Directory Administrators,dc=
 ldapsearch -x -D "uid=myuser,ou=People,dc=mydomain,dc=de" -w $pwd -b "dc=mydomain,dc=de" \* nsRole aci
 
 ```
+
+To see the current schema:
+
+```
+ldapsearch -xLLL -D "cn=Directory Manager" -w $pwd -b "cn=schema" '(objectclass=*)' objectclasses attributetypes
+```
