@@ -11,13 +11,13 @@ service kolabd start
 ```
 
 This is the code for the kolabd service:
-* https://git.kolab.org/pykolab/tree/kolabd/__init__.py#n213
+* https://cgit.kolab.org/pykolab/tree/kolabd/__init__.py#n236
 
 The code for the commandline sync starts here:
 * https://git.kolab.org/pykolab/tree/pykolab/cli/cmd_sync.py
 
 Synchronization happens here:
-* https://git.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py#n972
+* https://cgit.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py#n1049
 
 mailbox folders are created here (user_mailbox_create):
 * https://cgit.kolab.org/pykolab/tree/pykolab/imap/__init__.py
