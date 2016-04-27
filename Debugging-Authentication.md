@@ -4,6 +4,10 @@ Authentication happens in several places:
 
 * Kolab Webadmin
  * https://cgit.kolab.org/webadmin/tree/lib/Auth/LDAP.php#n135
+ * https://cgit.kolab.org/webadmin/tree/lib/kolab_api_controller.php#n292
+ * https://cgit.kolab.org/webadmin/tree/lib/kolab_client_api.php#n103
+ * https://cgit.kolab.org/webadmin/tree/lib/kolab_client_task.php#n204
+ * https://cgit.kolab.org/webadmin/tree/lib/kolab_client_task.php#n792 login form
 * Roundcube
  * see https://cgit.kolab.org/roundcubemail-plugins-kolab/tree/plugins/kolab_auth/kolab_auth_ldap.php#n57
 * kolab-saslauthd for IMAP, POP3, etc
