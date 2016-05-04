@@ -19,3 +19,8 @@ This should work:
     tail -f /var/log/kolab/pykolab.log
 
 But also no success???
+
+Call directly:
+
+    systemctl stop wallace
+    LANG=C /usr/sbin/wallaced -l debug -d 50 --user kolab
