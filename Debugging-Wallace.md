@@ -20,7 +20,10 @@ This should work:
 
 But also no success???
 
-Call directly:
+Call directly (see https://lists.kolab.org/pipermail/users/2015-August/019689.html):
 
     systemctl stop wallace
     LANG=C /usr/sbin/wallaced -l debug -d 50 --user kolab
+    # different output:
+    su - kolab -s /bin/bash
+         /usr/sbin/wallaced -l debug -d 9
