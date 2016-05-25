@@ -20,3 +20,18 @@ Error: emails stuck in queue
 This happens when sending emails should connect to amavis. 
 
 After a reboot of the whole machine, the emails were sent.
+
+
+Test if email would be accepted, does destination resolution work
+-----------------------------
+
+with telnet:
+
+    telnet localhost 25
+      mail from:test@example.org
+      rcpt to:invalid@example.org # OK because it is an external domain
+      rcpt to:invalid@localdomain.org # Recipient address rejected: User unknown in local recipient table
+      rcpt to:valid@localdomain.org # OK if that email address exists locally
+
+You can also test if forwarding emails to another server works, see http://www.pokorra.de/2016/05/configuring-postfix-to-distribute-emails-to-other-servers/
+    
