@@ -1,3 +1,7 @@
+https://cgit.kolab.org/guam/tree/README.md: "Guam is an IMAP proxy and filter written in Erlang developed by Kolab Systems."
+
+see also https://cgit.kolab.org/guam/tree/docs for Design overview, Functional description, and deployment.
+
 some useful commands:
 
     systemctl status guam
