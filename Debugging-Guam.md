@@ -45,3 +45,11 @@ Testing fixes (see https://cgit.kolab.org/guam/tree/README.md):
     # copy the compiled file
     cp /root/guam/apps/kolab_guam/ebin/kolab_guam_session.beam /opt/kolab_guam/lib/kolab_guam-0.8/ebin/
     systemctl start guam
+
+Test conneting:
+
+    telnet 127.0.0.1 143
+     should show something like:
+       * OK [CAPABILITY STARTTLS IMAP4rev1 LITERAL+ ID ENABLE AUTH=PLAIN AUTH=LOGIN SASL-IR] 052-centos7k16.kolab.pokorra.de Cyrus IMAP 2.5.8.12-Kolab-2.5.8-13.1.el7.kolab_16 server ready
+    imtest -p 993 -m login 127.0.0.1
+      does not work yet for me
