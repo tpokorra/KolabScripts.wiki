@@ -25,3 +25,7 @@ ps xaf | grep guam
 Sources:
 
 * https://cgit.kolab.org/guam/tree/apps/kolab_guam/src
+
+the sources are compiled to .beam files:
+
+    kolab_guam_session.erl becomes /opt/kolab_guam/lib/kolab_guam-0.8/ebin/kolab_guam_session.beam
