@@ -40,3 +40,8 @@ Testing fixes (see https://cgit.kolab.org/guam/tree/README.md):
     # vi app.config
     # run it
     make run
+    # or stop guam
+    systemctl stop guam
+    # copy the compiled file
+    cp /root/guam/apps/kolab_guam/ebin/kolab_guam_session.beam /opt/kolab_guam/lib/kolab_guam-0.8/ebin/
+    systemctl start guam
