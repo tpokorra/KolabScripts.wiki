@@ -17,3 +17,7 @@ ps xaf | grep guam
  2483 ?        Ssl    8:36 /opt/kolab_guam/erts-7.3.1/bin/beam.smp -Bd -- -root /opt/kolab_guam -progname kolab_guam -- -home /opt/kolab_guam/ -- -noshell -noinput -boot /opt/kolab_guam/releases/0.9/kolab_guam -config /opt/kolab_guam/releases/0.9/sys.config -name kolab_guam@127.0.0.1 -setcookie kolab_guam -- foreground
  2527 ?        S      0:00 /opt/kolab_guam/erts-7.3.1/bin/epmd -daemon
 ```
+
+Sources:
+
+* https://cgit.kolab.org/guam/tree/apps/kolab_guam/src
