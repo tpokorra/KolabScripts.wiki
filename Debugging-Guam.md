@@ -53,3 +53,11 @@ Test conneting:
        * OK [CAPABILITY STARTTLS IMAP4rev1 LITERAL+ ID ENABLE AUTH=PLAIN AUTH=LOGIN SASL-IR] 052-centos7k16.kolab.pokorra.de Cyrus IMAP 2.5.8.12-Kolab-2.5.8-13.1.el7.kolab_16 server ready
     imtest -p 143 -m login 127.0.0.1
       similar, asks for password, etc
+
+Listing the ports:
+
+    yum install net-tools
+    netstat -atploun | grep beam
+     shows guam listening on port imap (143) and imaps (993)
+    netstat -atploun | grep cyrus
+     shows cyrus listening on port 9993
