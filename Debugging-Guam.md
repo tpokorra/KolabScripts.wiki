@@ -6,7 +6,7 @@ some useful commands:
 some important files:
 
     /usr/lib/systemd/system/guam.service
-    /etc/guam/sys.config
+    /etc/guam/sys.config (referenced by symbolic link /opt/kolab_guam/releases/0.9/sys.config)
     /opt/kolab_guam/bin/kolab_guam
       starts /usr/bin/run_erl, Erlang
 
