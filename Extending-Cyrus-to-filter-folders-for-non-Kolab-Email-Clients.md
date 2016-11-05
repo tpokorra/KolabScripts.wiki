@@ -1,4 +1,5 @@
-These are my working notes to work on an alternative for the current guam. See the discussion on the Kolab Developers mailing list. If there are more features in guam, this approach with patching Cyrus would not make sense anymore.
+These are my working notes to work on an alternative for the current guam. See the discussion on the Kolab Developers mailing list: https://lists.kolab.org/pipermail/devel/2016-November/015490.html
+If there are more features in guam, this approach with patching Cyrus would not make sense anymore.
 
 * LIST https://tools.ietf.org/html/rfc6154#section-5.1
 
