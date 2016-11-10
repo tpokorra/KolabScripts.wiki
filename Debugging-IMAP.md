@@ -55,3 +55,9 @@ cyradm (see password in /etc/kolab/kolab.conf, section cyrus-imap):
     cyradm --user cyrus-admin localhost
 
 Note: port 9993 for Cyrus, 993 for guam!
+
+cyradm:
+
+    cat /etc/kolab/kolab.conf  | grep cyrus -C 3
+    cyradm localhost -u cyrus-admin    # using password from kolab.conf, cyrus-imap admin_password
+    delete user/hans/Calendar@mydomain.de
