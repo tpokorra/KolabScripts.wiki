@@ -34,4 +34,22 @@ with telnet:
       rcpt to:valid@localdomain.org # OK if that email address exists locally
 
 You can also test if forwarding emails to another server works, see http://www.pokorra.de/2016/05/configuring-postfix-to-distribute-emails-to-other-servers/
-    
+
+Test processing mail headers
+----------------------------
+
+with telnet:
+
+    telnet localhost 25
+      # important: paste line by line, not all in one go!
+      HELO client.example.com
+      MAIL FROM:mail@example.org
+      RCPT TO:timotheus.pokorra@mydomain.de
+      DATA
+      X-Spam-Status: Yes
+      Spam-Status: Yes
+      Subject: Test message
+      
+      This is a test message.
+      .
+      QUIT
