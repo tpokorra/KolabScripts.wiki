@@ -5,9 +5,9 @@ Sometimes, the sync fails, and it is good to see why the process hangs.
 
 To test this, run these commands:
 ```
-service kolabd stop
+systemctl stop kolabd
 kolab -d 9 sync 2>&1 | tee kolab-sync.log
-service kolabd start
+systemctl start kolabd
 ```
 
 This is the code for the kolabd service:
