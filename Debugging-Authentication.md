@@ -38,3 +38,10 @@ To test authentication via cyrus:
 telnet localhost 143
    . login test secret
 ```
+
+To test authentication via cyrus over port 993:
+
+```
+openssl s_client -connect mykolab.myserver.de:993 -CApath /etc/ssl/certs
+   . login test secret
+```
