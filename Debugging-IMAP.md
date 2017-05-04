@@ -9,6 +9,14 @@ Show the quota and used space for each mailbox:
 
     kolab list-quota | grep -E "\(Used|Folder\: [^/]*/[^/]*@"
 
+or
+
+    /usr/lib/cyrus-imapd/quota
+
+To recalculate the quota:
+
+    /usr/lib/cyrus-imapd/quota -f
+
 To list acls of a folder:
 
     kolab list-mailbox-acls "user/test2.test2/Calendar/Personal Calendar@test.pokorra.de"
