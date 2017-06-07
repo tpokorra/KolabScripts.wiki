@@ -10,6 +10,10 @@ To add your own debug messages, call anywhere in the Roundcube code:
 
     rcube::write_log('errors', "This is my test message, see /var/log/roundcubemail/errors");
 
+Or you can write to `/var/log/roundcubemail/console`:
+
+    rcube::console("this message goes to /var/log/roundcubemail/console");
+
 Debugging authentication, which calls `/usr/share/php/Net/LDAP3.php`. make sure that debug_level is 1:
 
     protected $debug_level = 1;
