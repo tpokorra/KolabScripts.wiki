@@ -69,3 +69,9 @@ cyradm:
     cat /etc/kolab/kolab.conf  | grep cyrus -C 3
     cyradm localhost -u cyrus-admin    # using password from kolab.conf, cyrus-imap admin_password
     delete user/hans/Calendar@mydomain.de
+
+Test a connection from the outside, over port 995 (pop3s) (see also [https://blog.yimingliu.com/2009/01/23/testing-a-pop3-server-via-telnet-or-openssl/]):
+
+    openssl s_client -connect mykolabserver.de:995
+      USER <user>
+      PASS <pwd>
