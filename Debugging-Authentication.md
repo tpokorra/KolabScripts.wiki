@@ -9,7 +9,7 @@ Authentication happens in several places:
   * https://cgit.kolab.org/webadmin/tree/lib/kolab_client_task.php#n204
   * https://cgit.kolab.org/webadmin/tree/lib/kolab_client_task.php#n792 login form
 * Roundcube
-  * see https://cgit.kolab.org/roundcubemail-plugins-kolab/tree/plugins/kolab_auth/kolab_auth.php#n374
+  * see https://cgit.kolab.org/roundcubemail-plugins-kolab/tree/plugins/kolab_auth/kolab_auth.php#n438
 * kolab-saslauthd for IMAP, POP3, etc
   * see https://cgit.kolab.org/pykolab/tree/saslauthd/__init__.py#n243
   * it uses https://cgit.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py
