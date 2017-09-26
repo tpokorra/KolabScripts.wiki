@@ -11,7 +11,7 @@ Authentication happens in several places:
 * Roundcube
   * see https://cgit.kolab.org/roundcubemail-plugins-kolab/tree/plugins/kolab_auth/kolab_auth.php#n438
   * and: https://github.com/roundcube/roundcubemail/blob/master/program/lib/Roundcube/rcube_imap_generic.php#L685
-  * Authentication in Roundcube is like telnet to Cyrus Port 443, see below
+  * Authentication in Roundcube is like telnet to Cyrus Port 143, see below
 * kolab-saslauthd for IMAP, POP3, etc
   * see https://cgit.kolab.org/pykolab/tree/saslauthd/__init__.py#n243
   * it uses https://cgit.kolab.org/pykolab/tree/pykolab/auth/ldap/__init__.py
