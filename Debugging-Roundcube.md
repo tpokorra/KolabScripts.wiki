@@ -14,6 +14,10 @@ Or you can write to `/var/log/roundcubemail/console`:
 
     rcube::console("this message goes to /var/log/roundcubemail/console");
 
+in plugin kolab_auth, log messages are written to /var/log/roundcubemail/userlogins with:
+
+    self::log_login_error($user, "No user record found");
+
 Debugging authentication, which calls `/usr/share/php/Net/LDAP3.php`. make sure that debug_level is 1:
 
     protected $debug_level = 1;
