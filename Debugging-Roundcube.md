@@ -1,4 +1,4 @@
-See also http://trac.roundcube.net/wiki/Howto_ReportIssues#Howtousethelogs
+See also https://github.com/roundcube/roundcubemail/wiki/Howto-Report-Issues#how-to-use-the-logs
 
 Make sure in the file `/etc/roundcubemail/config.inc.php` you enable debugging:
 
