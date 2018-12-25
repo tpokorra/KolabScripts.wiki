@@ -1,6 +1,7 @@
 To see the data that is stored in LDAP, these commands are useful:
 
 ```
+pwd=`cat /etc/kolab/kolab.conf | grep "^bind_pw" | cut -d " " -f 3`
 # show all domains
 ldapsearch -D "cn=Directory Manager" -w $pwd -b cn=kolab,cn=config
 # show all users of that domain
